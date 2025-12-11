@@ -1,0 +1,25 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "description": "Financial Service App Backend",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "moment-timezone": "^0.6.0",
+    "mongoose": "^7.0.3",
+    "node-cache": "^5.1.2",
+    "node-cron": "^4.2.1",
+    "yahoo-finance2": "^3.10.2"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
